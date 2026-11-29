@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MAFATI",
+    "slug": "mafati",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#101827",
+    "android": {
+      "package": "com.ahmednoaman.mafati",
+      "adaptiveIcon": {
+        "backgroundColor": "#101827"
+      }
+    }
+  }
+}
