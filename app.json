@@ -10,6 +10,16 @@
     "android": {
       "package": "com.ahmednoaman.mafati"
     },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
+    ],
     "sdkVersion": "52.0.0",
     "platforms": [
       "ios",
