@@ -14,6 +14,16 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#101827"
       }
+    },
+    "sdkVersion": "52.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "883301f3-8efb-4c68-adb6-04896c7b0e52"
+      }
     }
   }
 }
